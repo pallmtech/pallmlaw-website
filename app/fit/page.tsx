@@ -47,7 +47,7 @@ const frequentlyAskedQuestions = [
   {
     question: "Is PallmLaw an AI product?",
     answer:
-      "AI is a governed access layer, not the primary product category. Approved AI clients can use scoped, read-only MCP tools. They cannot directly change firm records or send email through PallmLaw.",
+      "Approved assistants can use scoped tools to answer operational questions and, where configured, make selected authorized record updates. They cannot send email directly; existing configured workflows govern downstream reminders.",
   },
   {
     question: "How is PallmLaw configured for a firm?",
@@ -132,7 +132,7 @@ export default function FitPage() {
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/estate-planning">
                   See Estate Planning Page

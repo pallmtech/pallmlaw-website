@@ -18,7 +18,7 @@ const floridaPoints = [
   "Automated workflows for retained, drafting, signing, and binder handoffs",
   "Firm-branded, stage-aware client communication for repeatable updates and milestones",
   "Firm intelligence for retained rate, cycle timing, workload, and team reliability",
-  "AI agent connected through governed read-only operational visibility",
+  "Firm-controlled AI access for operational questions",
   "Dedicated per-firm infrastructure with a separate instance and database",
 ];
 
@@ -66,7 +66,7 @@ export default function EstatePlanningSoftwareFloridaPage() {
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/platform">
                   Explore Platform

@@ -19,7 +19,7 @@ const workflowPoints = [
   "Firm-branded client communication tied to workflow milestones",
   "Run history and traceability for automation activity",
   "Firm intelligence for stalled work, timing, workload, and team reliability",
-  "AI agent connected through governed read-only operational visibility",
+  "Firm-controlled AI access for operational questions",
 ];
 
 export default function LegalWorkflowSoftwarePage() {
@@ -62,7 +62,7 @@ export default function LegalWorkflowSoftwarePage() {
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/intelligence">
                   See Intelligence

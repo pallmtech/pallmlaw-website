@@ -39,7 +39,7 @@ const infrastructurePoints = [
   },
   {
     title: "Governed AI access",
-    body: "Approved AI clients use scoped, read-only MCP tools through PallmLaw-owned authorization. They do not receive arbitrary SQL or direct database access.",
+    body: "Approved AI clients use scoped tools through PallmLaw-owned authorization. Access can remain read-only; supported writes require separate authorization and configuration.",
   },
   {
     title: "Durable access history",
@@ -50,7 +50,7 @@ const infrastructurePoints = [
 const boundaries = [
   "Dedicated does not mean that PallmLaw is installed on an office server.",
   "Dedicated does not imply that the firm owns or directly administers the underlying cloud account.",
-  "Read-only API and MCP access does not permit arbitrary database access or unrestricted fields.",
+  "Neither the REST API nor the AI connector permits unrestricted fields or arbitrary database access.",
   "Connected AI clients cannot edit records, send email, execute workflows, or perform autonomous legal work through PallmLaw MCP tools.",
   "This page does not make unverified certification, uptime, backup, encryption, or regulatory-compliance claims.",
 ];
@@ -69,7 +69,7 @@ const faqs = [
   {
     question: "Can connected AI tools access the database directly?",
     answer:
-      "No. Approved AI clients use explicit, scoped, read-only MCP tools. PallmLaw does not expose arbitrary SQL, unrestricted database access, or cross-firm data access.",
+      "No. Approved AI clients use explicit, scoped MCP tools. PallmLaw does not expose arbitrary SQL, unrestricted database access, or cross-firm data access.",
   },
   {
     question: "Does PallmLaw replace the firm's existing legal systems?",

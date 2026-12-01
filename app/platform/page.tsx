@@ -42,7 +42,7 @@ const layers = [
   {
     id: "06",
     title: "AI Agent Connected",
-    body: "Expose approved operational tools to connected AI clients without permitting record changes or email sending.",
+    body: "Connect approved assistants for operational questions and, where configured, explicitly authorized updates to supported records.",
   },
 ];
 
@@ -53,7 +53,7 @@ const trustPoints = [
   },
   {
     title: "Governed operational access",
-    body: "Firm-controlled administration, scoped read-only API and MCP access, rate controls, and durable audit history keep access bounded and attributable.",
+    body: "Firm-controlled administration, a read-only REST API, scoped AI tools, and durable audit history keep access bounded and attributable.",
   },
   {
     title: "Designed to work alongside the legal stack",

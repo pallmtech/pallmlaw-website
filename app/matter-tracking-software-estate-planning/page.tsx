@@ -18,7 +18,7 @@ const matterPoints = [
   "Automated workflows for repeatable next steps, deadlines, reminders, and handoffs",
   "Firm-branded client communication when matters hit key milestones",
   "Firm intelligence that shows stalled work, timing, workload, and team reliability",
-  "AI agent connected through governed read-only operational visibility",
+  "Firm-controlled AI access for operational questions",
 ];
 
 export default function MatterTrackingSoftwareEstatePlanningPage() {
@@ -61,7 +61,7 @@ export default function MatterTrackingSoftwareEstatePlanningPage() {
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/estate-planning-software">
                   See Estate Planning Software

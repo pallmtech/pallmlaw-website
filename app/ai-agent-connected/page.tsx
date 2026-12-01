@@ -8,7 +8,7 @@ import ScheduleCallButton from "@/components/site/ScheduleCallButton";
 export const metadata: Metadata = {
   title: "AI Agent Connected Intelligence for Estate Planning Firms",
   description:
-    "Ask Estate Planning operational questions in plain English through PallmLaw, with approved AI access that stays read-only, scoped, consent-based, and audited.",
+    "Ask estate planning operational questions through PallmLaw and, where configured, authorize selected record updates with scoped, audited access.",
   alternates: {
     canonical: "/ai-agent-connected",
   },
@@ -23,11 +23,11 @@ const aiQuestions = [
 ];
 
 const aiGuardrails = [
-  "Scoped, read-only MCP-compatible tools for approved AI clients",
+  "Scoped MCP tools for approved AI clients; access can remain read-only",
   "Tool-based answers instead of unrestricted database access",
   "User-attributed authorization and audit visibility",
   "Matter, task, deadline, note, communication, and Firm Intelligence context",
-  "No AI record changes, email sending, workflow execution, or legal advice",
+  "Selected record updates require configured write access and the connected user’s permissions",
 ];
 
 const aiIconCards = [
@@ -44,7 +44,7 @@ const aiIconCards = [
   {
     label: "Read-Only Access",
     mark: "RO",
-    body: "Agents retrieve operational context without record-change permission.",
+    body: "Read-only access lets an assistant retrieve operational context without changing records.",
   },
   {
     label: "Audit Log",
@@ -57,9 +57,9 @@ const aiIconCards = [
     body: "Matter, workload, deadline, bottleneck, and performance context.",
   },
   {
-    label: "No Write Access",
-    mark: "NO",
-    body: "No AI editing, deleting, emailing, or workflow execution.",
+    label: "Controlled Updates",
+    mark: "OK",
+    body: "With configured write access, an authorized assistant can update supported matters, tasks, contacts, and notes.",
   },
 ];
 
@@ -73,7 +73,7 @@ export default function AiAgentConnectedPage() {
             <div className="frame frame-dark">
               <div className="frame-meta">
                 <span>MCP Access</span>
-                <span>Read-Only Operational Intelligence</span>
+                <span>Firm-Controlled Operational Access</span>
               </div>
               <Image
                 src="/app-images/ai_agent_connected_mcp_hero.png"
@@ -91,14 +91,14 @@ export default function AiAgentConnectedPage() {
                 Approved AI assistants can answer practical questions about
                 retained matters, workload, deadlines, bottlenecks,
                 communication history, and firm performance in plain English.
-                PallmLaw provides the trust layer: read-only, scoped,
-                consent-based tools with audited activity and no direct
-                database access.
+                Access can stay read-only. Where configured, the firm can
+                authorize supported updates to matters, tasks, contacts, or notes.
+                Activity is audited, and assistants never get direct database access.
               </p>
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/intelligence">
                   See Firm Intelligence
@@ -117,10 +117,12 @@ export default function AiAgentConnectedPage() {
               <p className="section-tag">Operational Intelligence</p>
               <h2>Operational answers, not generic AI chat.</h2>
               <p>
-                Approved agents use structured PallmLaw tools to retrieve current
-                operational context and answer what needs attention. They
-                cannot change records, send emails, execute workflows, or
-                perform autonomous legal work.
+                Approved assistants can look up what triggers a configured client
+                email and check the recorded send status for a matter. An
+                assistant with the right access can prepare a workflow draft;
+                publishing stays in PallmLaw. Assistants do not send email directly
+                or provide legal advice. Supported edits may trigger the firm’s
+                existing automation.
               </p>
               <ul className="detail-list">
                 {aiQuestions.map((question) => (
@@ -181,7 +183,7 @@ export default function AiAgentConnectedPage() {
               <div className="frame brand-collateral-frame">
                 <div className="frame-meta">
                   <span>MCP Governance</span>
-                  <span>Scoped + Read-Only + Audited</span>
+                  <span>Read-Only Access Example</span>
                 </div>
                 <Image
                   src="/app-images/mcp_read_only_governance_diagram.png"
