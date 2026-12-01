@@ -28,7 +28,7 @@ const productLinks = [
   {
     href: "/ai-agent-connected",
     label: "AI Agent Connected",
-    description: "Governed read-only MCP tools",
+    description: "Firm-controlled AI tools",
   },
   {
     href: "/intelligence",
@@ -148,7 +148,7 @@ export default function SiteHeader({ current }: SiteHeaderProps) {
             Insights
           </Link>
         </nav>
-        <ScheduleCallButton className="cta-chip" label="Book Fit Conversation" />
+        <ScheduleCallButton className="cta-chip" label="Book a 15-minute intro" />
       </div>
     </header>
   );

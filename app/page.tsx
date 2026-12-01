@@ -125,7 +125,7 @@ const roadmap = [
     phase: "Connect",
     title: "AI Agent Connected",
     body:
-      "Read-only AI connector access that exposes approved operational tools, records client and user activity, and does not permit AI record changes.",
+      "Start with read-only operational questions. Where configured, explicitly authorized assistants can also make selected record updates, with activity logged.",
   },
 ];
 
@@ -158,7 +158,7 @@ const seoPages = [
   {
     href: "/ai-agent-connected",
     title: "Connect Approved AI Agents",
-    body: "Give approved AI assistants governed, read-only MCP tools for operational intelligence without write access.",
+    body: "Ask operational questions or enable selected updates for approved assistants, with firm-controlled permissions.",
   },
   {
     href: "/estate-planning-software",
@@ -274,15 +274,14 @@ export default function Home() {
             <div className="hero-wide-copy">
               <p className="eyebrow">Trusts &amp; Estates Operations + Intelligence</p>
               <h1>
-                Operations and Intelligence for Trusts and Estates Firms
+                Keep estate planning matters moving, from retention to signing
               </h1>
-              <p className="hero-tagline">Track. Automate. Optimize.</p>
+              <p className="hero-tagline">See what’s next, who owns it, and what’s overdue.</p>
               <p className="lede">
-                PallmLaw turns Estate Planning, Probate, and Trust
-                Administration matters into visible, enforced,
-                measurable pipeline and gives owners real answers about where
-                work is stuck and handoffs are breaking down, without replacing the
-                tools the firm already uses.
+                PallmLaw connects tasks, deadlines, and client updates to the
+                matter. See what’s waiting on the client, what’s ready for
+                signing, and which handoffs need attention. It works alongside
+                the practice management, drafting, and intake tools you already use.
               </p>
               <ul className="hero-feature-list">
                 <li>Visibility Across Every Matter</li>
@@ -294,7 +293,7 @@ export default function Home() {
               <div className="hero-actions">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/estate-planning">
                   Explore Estate Planning
@@ -549,8 +548,9 @@ export default function Home() {
               <p>
                 Approved AI assistants can answer practical questions about
                 retained matters, workload, deadlines, bottlenecks, and
-                performance in plain English. Access stays read-only, scoped,
-                consent-governed, and audited.
+                performance in plain English. Firms can keep access read-only
+                or, where configured, authorize selected record updates. Access
+                is scoped, consent-based, and audited.
               </p>
               <div className="inline-cta-row">
                 <Link className="button button-secondary" href="/ai-agent-connected">

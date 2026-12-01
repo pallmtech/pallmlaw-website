@@ -56,7 +56,7 @@ export default function ClientCommunicationAutomationPage() {
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/workflow-automation">
                   See Workflow Automation

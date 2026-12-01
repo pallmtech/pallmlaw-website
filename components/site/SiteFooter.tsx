@@ -62,7 +62,7 @@ export default function SiteFooter() {
 
         <div className="footer-layout footer-layout-bottom">
           <div className="footer-cta">
-            <h2>Book a fit conversation.</h2>
+            <h2>Book a 15-minute PallmLaw intro.</h2>
             <p>
               If your firm is still relying on memory, scattered follow-up, and
               status chasing to move matters forward, see what an operating and
@@ -70,7 +70,7 @@ export default function SiteFooter() {
             </p>
             <ScheduleCallButton
               className="button button-primary"
-              label="Start The Conversation"
+              label="Book a 15-minute intro"
             />
           </div>
 

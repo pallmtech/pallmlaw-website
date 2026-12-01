@@ -18,7 +18,7 @@ const outcomes = [
   "Automated workflows for repeatable matter stages, tasks, deadlines, and handoffs",
   "Firm-branded client communication tied to workflow events",
   "Firm intelligence for bottlenecks, retained rate, timing, and team reliability",
-  "AI agent connected through governed read-only operational visibility",
+  "Firm-controlled AI access for operational questions",
   "A scalable operating and intelligence system around the firm's actual process",
 ];
 
@@ -65,7 +65,7 @@ export default function EstatePlanningSoftwarePage() {
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link className="button button-secondary" href="/estate-planning">
                   See Estate Planning Page

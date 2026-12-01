@@ -55,20 +55,18 @@ export default function EstatePlanningPage() {
           <div className="container estate-hero-grid">
             <div className="estate-hero-copy">
               <p className="section-tag">Estate Planning</p>
-              <h1 className="page-title">The operating and intelligence system for Estate Planning delivery.</h1>
+              <h1 className="page-title">See what’s blocking the next estate planning signing.</h1>
               <p>
-                PallmLaw helps Estate Planning firms track every retained matter,
-                automate repeatable workflow, keep clients informed from the
-                matter lifecycle, and give leadership the operational truth
-                needed to scale without losing control.
-                It works alongside Clio, LEAP, WealthCounsel, and similar tools
-                rather than replacing practice management, drafting, or intake
-                systems.
+                Follow retained matters from information gathering and drafting
+                through signing and binder follow-up. Give each handoff an owner,
+                use your own email templates for milestone reminders, and check
+                the matter’s history before contacting a client. PallmLaw works
+                alongside your practice management, drafting, and intake tools.
               </p>
               <div className="inline-cta-row">
                 <ScheduleCallButton
                   className="button button-primary"
-                  label="Book Fit Conversation"
+                  label="Book a 15-minute intro"
                 />
                 <Link
                   className="button button-secondary"
